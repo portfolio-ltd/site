@@ -15,10 +15,14 @@ screenshots:
   - src: /apps/nutritrack/screenshot-3.jpg
     alt: "Searching 'dal' across 480+ Indian and Asian dishes"
   - src: /apps/nutritrack/screenshot-4.jpg
-    alt: "Today's supplements checklist"
+    alt: "Editing a logged item: its meal, amount, numbers and time, with Log again and Delete"
   - src: /apps/nutritrack/screenshot-5.jpg
-    alt: "Progress: streak, a short summary of the week, daily calories and weight"
+    alt: "Today's supplements checklist"
   - src: /apps/nutritrack/screenshot-6.jpg
+    alt: "Progress: streak, a short summary of the week, daily calories and weight"
+  - src: /apps/nutritrack/screenshot-7.jpg
+    alt: "Weight over 30 days against the pace of the plan, with an offer to update targets"
+  - src: /apps/nutritrack/screenshot-8.jpg
     alt: "Your daily plan after one setup screen"
 techStack: [Swift, SwiftUI, SwiftData, HealthKit, AVFoundation, Vision, App Intents, Foundation Models, WidgetKit, Swift Charts]
 supportEmail: hello@sagarchandagarwal.com
