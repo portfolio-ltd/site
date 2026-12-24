@@ -1,6 +1,6 @@
 ---
 app: "Alertbook"
-lastUpdated: "2026-11-19"
+lastUpdated: "2026-12-24"
 ---
 
 ## Overview
@@ -39,13 +39,21 @@ You can share a bank alert to Alertbook from another app, paste one, or set up a
 
 You can attach a photo of a bill to a transaction, from the camera or by picking one photo. Only the photo you choose is used. It is saved on your phone and is never uploaded.
 
-## On-device AI assistant (optional)
+## Ask, and the phone's own model
 
-The "Ask" feature uses a language model that runs entirely on your phone. Turning it on triggers a **one-time download of the model file** (about 610 MB, or 1.6 GB if you choose the larger model) from Hugging Face's servers. The download contains no information about you, and your questions and answers are processed offline, on your phone.
+Ask answers questions about your spending. Every figure is worked out by the app from the ledger on your phone. Where your phone has its own on-device language model (Apple Intelligence on recent iPhones, Gemini Nano on some Android phones), Alertbook may hand it a question to understand, or a payee to suggest a category for. That model is part of the phone's system and runs on the device: Alertbook sends nothing to Apple, Google or anyone else, and downloads no model of its own. On phones without such a model, Ask still answers common questions and simply skips these extras.
+
+## Bank statements you import (optional)
+
+You can import a statement your bank gave you as a CSV file. It is read on your phone and its payments are added to the ledger there.
+
+## Home-screen widget (optional)
+
+If you add the Alertbook widget, the app keeps this month's total, the budget line and the three latest payees and amounts where the widget can show them. That copy stays on your phone.
 
 ## Other network activity
 
-There is none. Apart from Gmail import, mailboxes you add yourself and the optional model download, Alertbook makes no network requests. Its fonts are built into the app.
+There is none. Apart from Gmail import and mailboxes you add yourself, Alertbook makes no network requests. Its fonts are built into the app.
 
 ## Exports and backups
 
@@ -53,11 +61,11 @@ CSV exports and backup files are created on your phone. They go only where you c
 
 ## Permissions
 
-**Android:** SMS (transaction import), notifications (a note when a payment or credit is filed from a bank alert, a reminder when a regular payment is due, and an alert when spending reaches a budget you set), biometrics (app lock), camera (only when you take a receipt photo), internet (mail import and the model download), and starting at boot so background imports keep running. **iOS:** Face ID (app lock), notifications (payment alerts, payment reminders and budget alerts), camera (only when you take a receipt photo), and photo library access limited to the one photo or backup file you pick. Alertbook never browses your photo library.
+**Android:** SMS (transaction import), notifications (a note when a payment or credit is filed from a bank alert, a reminder when a regular payment is due, and an alert when spending reaches a budget you set), biometrics (app lock), camera (only when you take a receipt photo), internet (mail import), and starting at boot so background imports keep running. **iOS:** Face ID (app lock), notifications (payment alerts, payment reminders and budget alerts), camera (only when you take a receipt photo), and photo library access limited to the one photo or backup file you pick. Alertbook never browses your photo library.
 
 ## Data deletion
 
-**Settings → Clear all data** deletes every transaction, setting, connected account, saved mailbox password, receipt photo, the downloaded Ask model and the on-device backup. Uninstalling the app also removes all of its data. There is no server-side copy, because none exists.
+**Settings → Clear all data** deletes every transaction, setting, connected account, saved mailbox password, receipt photo, the widget's copy and the on-device backup. Uninstalling the app also removes all of its data. There is no server-side copy, because none exists.
 
 ## Children's privacy
 
